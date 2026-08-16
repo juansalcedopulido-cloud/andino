@@ -52,10 +52,7 @@ footer{
     font-size: 1rem;
     cursor: pointer;
 }
-.logo {
-    position: relative;
-    top: 20px;
-    left: 30px;
-    width: 120px;
+.logo img {
+    width: 200px;
     height: auto;
 }
