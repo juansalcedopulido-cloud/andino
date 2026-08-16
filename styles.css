@@ -72,3 +72,12 @@ nav {
     align-items: center;
     width: 100%;
 }
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: 500;
+}
+nav a:hover {
+    color: #8b5e3c;
+}
